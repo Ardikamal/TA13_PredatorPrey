@@ -237,12 +237,4 @@ Bebas digunakan untuk keperluan akademik, penelitian, dan pengembangan.
 
 ---
 
-Siap digunakan — tinggal COPY!
-Kalau Ardi mau tambahan seperti:
-
-✔ README + gambar preview
-✔ README versi English
-✔ Badge GitHub otomatis
-✔ Dokumentasi API
-
 
